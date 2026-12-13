@@ -1,0 +1,9 @@
+name = 强制代理域名
+routing = 0
+
+2, hatch-api.meta.ai
+2, hatch.metaaivm.com
+2, apple-relay.cloudflare.com
+2, mask.icloud.com
+2, mask-h2.icloud.com
+2, graph.facebook.com
